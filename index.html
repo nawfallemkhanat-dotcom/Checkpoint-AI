@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pricing</title>
+	<style>
+		body { font-family: Arial, sans-serif; background:#f6f6f6; padding:40px; }
+		.grid { display:flex; flex-wrap:wrap; justify-content:center; gap:12px }
+	</style>
+	<script type="module" src="./pricing-component.js"></script>
+</head>
+<body>
+
+	<div class="grid">
+		<pricing-card title="Basic Plan" price="$9.99 /month" features="1 GB Storage|Basic Support|All Core Features" button="Start Trial"></pricing-card>
+
+		<pricing-card title="Pro Plan" price="$19.99 /month" features="10 GB Storage|Priority Support|Advanced Features" button="Start Free"></pricing-card>
+
+		<pricing-card title="Enterprise" price="Contact Us" features="Unlimited Storage|Dedicated Support|Custom Features" button="Contact Sales"></pricing-card>
+	</div>
+
+</body>
+</html>
